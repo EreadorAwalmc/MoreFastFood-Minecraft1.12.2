@@ -1,0 +1,168 @@
+{
+  "id_map": {},
+  "mod_elements": [
+    {
+      "name": "Frenchfries",
+      "type": "food",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "PotatoToFrenchFries",
+      "type": "recipe",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "RawHamburgerFoodEaten",
+      "type": "procedure",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RawHamburger",
+      "type": "food",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "rawhamburger"
+    },
+    {
+      "name": "Torawhamburger",
+      "type": "recipe",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "Hamburger",
+      "type": "food",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "Tohamburger",
+      "type": "recipe",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "RawChickenNuggetFoodEaten",
+      "type": "procedure",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ]
+      }
+    },
+    {
+      "name": "RawChickenNugget",
+      "type": "food",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "ChickenToRawChickenNugget",
+      "type": "recipe",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "ChickenNugget",
+      "type": "food",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "ToCNONE",
+      "type": "recipe",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "TCNT",
+      "type": "recipe",
+      "sortid": 11,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "language_map": {
+    "zh_tw": {
+      "item.rawchickennugget.name": "…˙ÎuâK",
+      "item.frenchfries.name": " Ìól",
+      "item.rawhamburger.name": "…˙ùh±§",
+      "item.chickennugget.name": "ÎuâK",
+      "item.hamburger.name": "ùh±§"
+    },
+    "en_us": {
+      "item.rawchickennugget.name": "Raw Chicken Nugget",
+      "item.frenchfries.name": "French fries",
+      "item.rawhamburger.name": "Raw Hamburger",
+      "item.chickennugget.name": "Chicken Nugget",
+      "item.hamburger.name": "Hamburger"
+    },
+    "zh_cn": {
+      "item.rawchickennugget.name": "…˙º¶øÈ",
+      "item.frenchfries.name": " ÌÃı",
+      "item.rawhamburger.name": "…˙∫∫±§",
+      "item.chickennugget.name": "º¶øÈ",
+      "item.hamburger.name": "∫∫±§"
+    }
+  },
+  "workspaceSettings": {
+    "modid": "morefood",
+    "modName": "MoreFood",
+    "version": "1.0.0",
+    "author": "YSN, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "1.12.2",
+    "modElementsPackage": "net.mcreator.morefood",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202000214217
+}
